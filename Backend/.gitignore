@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment Variables
+.env
+
+# FastAPI / Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Mac
+.DS_Store
+
+# Pytest
+.pytest_cache/
+
+# Build files
+dist/
+build/
+
+# Node Modules (if frontend exists)
+node_modules/
+
+# React/Vite
+.vite/
+
+# Coverage
+.coverage
+htmlcov/
